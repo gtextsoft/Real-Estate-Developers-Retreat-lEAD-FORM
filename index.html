@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REDR 2026 Lead Form | Anniversary Edition</title>
+    <meta
+      name="description"
+      content="Reserve your seat for the Real Estate Developers' Retreat 2026 (Anniversary Edition) in Jasper, Ibeju-Lekki, Lagos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div>
+          <p class="eyebrow">June 1st - 4th, 2026</p>
+          <h1>Real Estate Developers' Retreat</h1>
+          <p class="subhead">Anniversary Edition</p>
+        </div>
+        <a class="cta-link" href="#lead-form">Reserve Seat</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h2>High-Level Minds. High-Level Execution.</h2>
+            <p>
+              This is not just another event. It is a high-level gathering designed for
+              visionary developers ready to scale, structure, and dominate the future of
+              real estate.
+            </p>
+            <ul class="hero-points">
+              <li>4 power-packed days</li>
+              <li>Single package: ₦2.5M</li>
+              <li>Couple package: ₦3.5M</li>
+              <li>Venue: Jasper, Ibeju-Lekki, Lagos</li>
+            </ul>
+          </div>
+          <div class="card form-card" id="lead-form">
+            <h3>Reserve Your Seat</h3>
+            <p class="helper">
+              Fill this quick form and our team will contact you with registration details.
+            </p>
+            <form
+              id="retreatLeadForm"
+              action="https://formspree.io/f/mkoyrkrl"
+              method="POST"
+              novalidate
+            >
+              <label for="fullName">Full name</label>
+              <input id="fullName" name="fullName" type="text" required />
+
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" required />
+
+              <label for="phone">Phone number (WhatsApp preferred)</label>
+              <input id="phone" name="phone" type="tel" required />
+
+              <label for="company">Company / Brand name</label>
+              <input id="company" name="company" type="text" />
+
+              <label for="package">Preferred package</label>
+              <select id="package" name="package" required>
+                <option value="">Select package</option>
+                <option value="Single - ₦2.5M">Single - ₦2.5M</option>
+                <option value="Couple - ₦3.5M">Couple - ₦3.5M</option>
+              </select>
+
+              <label for="message">What is your biggest goal for this retreat?</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+
+              <input type="hidden" name="_subject" value="New REDR 2026 Lead Submission" />
+
+              <label class="consent">
+                <input id="consent" name="consent" type="checkbox" required />
+                <span>I agree to be contacted about the Real Estate Developers' Retreat.</span>
+              </label>
+
+              <button type="submit">Submit Interest</button>
+              <p id="formStatus" class="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h3>What You Will Master</h3>
+          <div class="grid-2">
+            <article class="card">
+              <h4>Day 1: Clarity & Positioning</h4>
+              <p>Define your niche, authority, and long-term developer vision.</p>
+            </article>
+            <article class="card">
+              <h4>Day 2: Smart Development & Funding</h4>
+              <p>Structure profitable projects and unlock creative financing.</p>
+            </article>
+            <article class="card">
+              <h4>Day 3: Sales, Marketing & Global Expansion</h4>
+              <p>Sell faster and attract diaspora and international investors.</p>
+            </article>
+            <article class="card">
+              <h4>Day 4: Systems, Leadership & Legacy</h4>
+              <p>Build scalable teams and systems that outlive daily founder dependence.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h3>Why Attend</h3>
+          <div class="grid-3">
+            <article class="card">
+              <h4>Scale With Structure</h4>
+              <p>Practical frameworks to build and run profitable development systems.</p>
+            </article>
+            <article class="card">
+              <h4>Build Global Relevance</h4>
+              <p>Position your projects for premium local and international capital.</p>
+            </article>
+            <article class="card">
+              <h4>Lead for Legacy</h4>
+              <p>Create a real estate business that outlives you.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>Real Estate Developers' Retreat - Anniversary Edition</p>
+        <a href="https://lakowe.stephenakintayofoundation.org/" target="_blank" rel="noreferrer">
+          Source Website
+        </a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
